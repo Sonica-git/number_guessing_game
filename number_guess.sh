@@ -35,6 +35,7 @@ read GUESS
 # Loop until correct number is guessed
 until [[ $GUESS -eq $SECRET_NUMBER ]]
 do
+# Check if the input is an integer
   if [[ ! $GUESS =~ ^[0-9]+$ ]]
   then
     echo "That is not an integer, guess again:"
