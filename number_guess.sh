@@ -1,4 +1,6 @@
 #!/bin/bash
+# Number Guessing Game for freeCodeCamp
+
 
 PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 
